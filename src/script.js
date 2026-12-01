@@ -7,8 +7,8 @@ import './scripts/skills.js';
 // page images (copied to dist/images; index.html points at images/...)
 import './images/boston-market__wireframe.webp';
 import './images/boston-market__final.webp';
+import './images/kitchen.webp'; // hero background
 // artifacts still to come: add each import here when its file lands in src/images
-// import './images/hero.jpg';
 // import './images/beat-understand.webp';
 // import './images/beat-simplify.webp';
 // import './images/beat-earn.webp';
